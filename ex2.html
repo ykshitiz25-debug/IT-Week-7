@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise</title>
+</head>
+
+<body style="width: 60%; border-width: 2px;">
+    <form>
+
+        <fieldset>
+            <p>HTML Form Test</p><br>
+
+            <table cellpadding="10">
+                <tr>
+                    <td><label>Name</label></td>
+                    <td><input type="text" name="name"></td>
+                </tr>
+
+                <tr>
+                    <td><label>Address</label></td>
+                    <td><input type="text" name="address"></td>
+                </tr>
+
+                <tr>
+                    <td><label>Email</label></td>
+                    <td><input type="text" name="email"></td>
+                </tr>
+
+                <tr>
+                    <td><label>Gender</label></td>
+                    <td>
+                        <input type="radio" name="gender" value="male"> Male
+                        <input type="radio" name="gender" value="female"> Female
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label>Hobbies</label></td>
+                    <td>
+                        <input type="checkbox" name="hobbies" value="Sports"> Sports
+                        <input type="checkbox" name="hobbies" value="Movies"> Movies
+                        <input type="checkbox" name="hobbies" value="Travelling"> Travelling
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label>Country</label></td>
+                    <td>
+                        <select name="country" required>
+                            <option value="nepal">Nepal</option>
+                            <option value="usa">USA</option>
+                            <option value="canada">Canada</option>
+                            <option value="uk">UK</option>
+                            <option value="australia">Australia</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label>Message</label></td>
+                    <td>
+                        <textarea name="message" rows="7" cols="40"></textarea>
+                    </td>
+                </tr>
+            </table>
+            <td>
+                <div class="button-group">
+                    <button type="submit" class="btn btn-submit">Submit</button>
+                    <button type="reset" class="btn btn-reset">Reset</button>
+                </div>
+            </td>
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
